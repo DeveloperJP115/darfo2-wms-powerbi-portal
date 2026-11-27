@@ -170,6 +170,7 @@ export const OFFICES = [
 				name: "FFEDIS",
 				embedUrl:
 					"https://app.powerbi.com/reportEmbed?reportId=2bee39c0-c218-4fd8-8100-7eaf1a3f2324&autoAuth=true&ctid=6898061d-1a6b-4e39-adfc-dc8afe072201",
+				thumbnail: "/thumbnails/amad/ffedis.png",
 				blurb: "",
 			},
 		],

@@ -416,8 +416,9 @@ Design notes, in case you extend it:
 
 For the office to confirm:
 
-- **Embed links for every office but PMED.** PMED's report was the first live one, signed
-  into and presented on 15 October 2026. The others still show "Report coming soon".
+- **Embed links for every office but PMED and AMAD.** PMED's report was the first live one,
+  signed into and presented on 15 October 2026; AMAD's FFEDIS followed. The others still
+  show "Report coming soon".
 - **The eight division names.** Drafted here, unchecked. So is "Isabela Experiment
   Station"; the original brief called it *Ilagan*.
 - **Whether Research Division and Regulatory Division have official acronyms.** They
